@@ -6,4 +6,4 @@ RTA: el RGBA la cantidad de blanco y negro como el brillo de la imagen
 RTA: El porcentaje de diferencia, si son de las mismas dimesiones y diferencias entre las dimesiones.
 
 ### ¿Qué opciones se pueden seleccionar al realizar la comparación ?
-RTA: No ignore nada, ignorar menos, ignorar colores, Ignorar el suavizado e ignorar alpha  
+RTA: No ignore nada, ignorar menos, ignorar colores, Ignorar el suavizado e ignorar alpha. Usar el tamaño original, escalar al mismo tamaño
